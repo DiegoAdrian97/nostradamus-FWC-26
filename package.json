@@ -1,0 +1,20 @@
+{
+  "name": "nostradamus-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nostradamus — World Cup 2026 predictor. Express JS backend.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/server.js",
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "import": "node --disable-warning=ExperimentalWarning src/scripts/import.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "express": "^4.21.2"
+  }
+}
